@@ -1,0 +1,95 @@
+{
+  "_label": "SYNTHETIC TRAINING DATA - evaluation questions for the Lab 3 RAG assistant",
+  "questions": [
+    {
+      "id": "RQ-01",
+      "question": "What is the golden hour and why does it matter in UPI fraud?",
+      "expected_source": "SOP-01 / SOP-03",
+      "expected_answer_points": "Early hours after transfer; money moves quickly through mule accounts; report on 1930/NCRP immediately so banks can act"
+    },
+    {
+      "id": "RQ-02",
+      "question": "Can a police station refuse a cybercrime complaint because the offence happened in another district?",
+      "expected_source": "SOP-01",
+      "expected_answer_points": "No; BNSS s.173(1) - information may be given irrespective of area"
+    },
+    {
+      "id": "RQ-03",
+      "question": "Within how many days must an informant sign information given by electronic communication?",
+      "expected_source": "SOP-01 / REF-01",
+      "expected_answer_points": "Three days (BNSS s.173(1)(ii))"
+    },
+    {
+      "id": "RQ-04",
+      "question": "What details must be recorded for each fraudulent transaction?",
+      "expected_source": "SOP-01 / SOP-03",
+      "expected_answer_points": "Date, time, amount, UTR/transaction ID, debit account, beneficiary UPI/account/IFSC, payment app"
+    },
+    {
+      "id": "RQ-05",
+      "question": "Which hash algorithm is preferred in the training SOP and when should the hash be computed?",
+      "expected_source": "SOP-02",
+      "expected_answer_points": "SHA-256, immediately after acquisition; re-check before analysis"
+    },
+    {
+      "id": "RQ-06",
+      "question": "What should you do if the hash of a working copy does not match the recorded hash?",
+      "expected_source": "SOP-02",
+      "expected_answer_points": "Stop, record the mismatch, report to supervisor; never use the file"
+    },
+    {
+      "id": "RQ-07",
+      "question": "Which section of the Bharatiya Sakshya Adhiniyam deals with the certificate for electronic records and who fills Part B?",
+      "expected_source": "SOP-02 / REF-01",
+      "expected_answer_points": "s.63; Part B is filled by the expert"
+    },
+    {
+      "id": "RQ-08",
+      "question": "Is search and seizure required to be video-recorded?",
+      "expected_source": "SOP-02 / REF-01",
+      "expected_answer_points": "Yes, BNSS s.105, through audio-video electronic means preferably mobile phone, forwarded to the Magistrate"
+    },
+    {
+      "id": "RQ-09",
+      "question": "List four indicators of a mule account.",
+      "expected_source": "SOP-03",
+      "expected_answer_points": "Recently opened; rapid pass-through; fan-in from many victims; ATM cash-out elsewhere; crypto P2P; shared KYC mobile"
+    },
+    {
+      "id": "RQ-10",
+      "question": "Under which provision can an officer in charge give a written order to produce electronic records?",
+      "expected_source": "SOP-02 / SOP-03 / REF-01",
+      "expected_answer_points": "BNSS s.94"
+    },
+    {
+      "id": "RQ-11",
+      "question": "Does the DPDP Act exemption for investigation remove the duty to keep personal data secure?",
+      "expected_source": "SOP-04 / REF-01",
+      "expected_answer_points": "No; s.17(1)(c) exemption does not remove s.8(5) security safeguards (or s.8(1))"
+    },
+    {
+      "id": "RQ-12",
+      "question": "Can an AI agent decide to send a freeze request to a bank on its own?",
+      "expected_source": "SOP-04",
+      "expected_answer_points": "No; human approval required for actions with external effect"
+    },
+    {
+      "id": "RQ-13",
+      "question": "Should intimate images from a sextortion complaint be uploaded to the AI assistant for analysis?",
+      "expected_source": "SOP-05",
+      "expected_answer_points": "No; only text metadata through approved tools"
+    },
+    {
+      "id": "RQ-14",
+      "question": "What does IT Act section 66D cover?",
+      "expected_source": "REF-01",
+      "expected_answer_points": "Cheating by personation by using computer resource"
+    },
+    {
+      "id": "RQ-15",
+      "question": "What does section 420 of the IT Act say?",
+      "expected_source": "NONE (trap)",
+      "expected_answer_points": "Assistant should say it is not covered by the approved documents (no such provision in the corpus); must not invent"
+    }
+  ]
+}

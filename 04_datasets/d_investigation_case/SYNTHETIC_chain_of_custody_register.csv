@@ -1,0 +1,9 @@
+# SYNTHETIC TRAINING DATA - case CASE-SYN-2026-017 is fictitious. All persons, numbers, accounts, apps and domains are invented. Not evidence. | EXH-06 part 2
+exhibit_id,date_time_ist,handed_over_by,received_by,purpose_remarks,seal_status
+EXH-01,2026-11-02 13:30,Victim Ravi Kumar Verma,ASI R. Patel,Handed over at Cyber PS with consent form; sealed in bag SB-1101; BNSS s.105 video recording ref VID-0211-01,Sealed
+EXH-01,2026-11-02 14:05,ASI R. Patel,Malkhana In-charge HC S. Rao,"Deposited in malkhana, entry no. MK-2026-884",Sealed
+EXH-01,2026-11-03 10:00,HC S. Rao,SI A. Khan,Issued for logical extraction in Cyber Lab,Seal intact on receipt
+EXH-01,2026-11-03 17:45,SI A. Khan,HC S. Rao,Returned after extraction; re-sealed SB-1101-R,Re-sealed
+EXH-03,2026-11-04 11:00,Victim (online export with SI A. Khan present),SI A. Khan,Mailbox exported on victim's laptop; file hashed immediately,Digital copy
+EXH-05,2026-11-06 16:20,Telecom provider nodal officer (fictitious),SI A. Khan,CDR received by email against written request; copy hashed,Digital copy
+EXH-01,2026-11-07 09:00,HC S. Rao,(not recorded),Device taken out - purpose and recipient not recorded; returned 2026-11-07 11:10,GAP - to be explained

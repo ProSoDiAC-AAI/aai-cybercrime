@@ -1,0 +1,208 @@
+# SYNTHETIC TRAINING DATA - fictitious organisation 'Sample State Police Data Centre (SSPDC)'. Not real logs. Not evidence.
+# Host: web01 (10.10.1.20) Linux sshd/auth log, times in IST (+05:30)
+Nov 17 17:00:00 web01 sshd[21001]: Accepted publickey for sysadmin from 10.10.5.20 port 43903 ssh2: ED25519 SHA256:SYNTHkeyAAAA
+Nov 17 17:00:01 web01 sshd[21001]: pam_unix(sshd:session): session opened for user sysadmin(uid=1001) by (uid=0)
+Nov 17 18:30:00 web01 sshd[21002]: Accepted publickey for sysadmin from 10.10.5.20 port 56466 ssh2: ED25519 SHA256:SYNTHkeyAAAA
+Nov 17 18:30:01 web01 sshd[21002]: pam_unix(sshd:session): session opened for user sysadmin(uid=1001) by (uid=0)
+Nov 17 20:25:00 web01 sshd[21003]: Accepted publickey for sysadmin from 10.10.5.20 port 43363 ssh2: ED25519 SHA256:SYNTHkeyAAAA
+Nov 17 20:25:01 web01 sshd[21003]: pam_unix(sshd:session): session opened for user sysadmin(uid=1001) by (uid=0)
+Nov 18 00:10:02 web01 sshd[21010]: Failed password for invalid user ubuntu from 203.0.113.45 port 52784 ssh2
+Nov 18 00:10:06 web01 sshd[21011]: Failed password for deploy from 203.0.113.45 port 63658 ssh2
+Nov 18 00:10:13 web01 sshd[21012]: Failed password for invalid user admin from 203.0.113.45 port 52308 ssh2
+Nov 18 00:10:15 web01 sshd[21013]: Failed password for invalid user user from 203.0.113.45 port 49144 ssh2
+Nov 18 00:10:19 web01 sshd[21014]: Failed password for invalid user guest from 203.0.113.45 port 39233 ssh2
+Nov 18 00:10:26 web01 sshd[21015]: Failed password for invalid user ubuntu from 203.0.113.45 port 31621 ssh2
+Nov 18 00:10:33 web01 sshd[21016]: Failed password for invalid user postgres from 203.0.113.45 port 53825 ssh2
+Nov 18 00:10:38 web01 sshd[21017]: Failed password for deploy from 203.0.113.45 port 35943 ssh2
+Nov 18 00:10:43 web01 sshd[21018]: Failed password for invalid user user from 203.0.113.45 port 62666 ssh2
+Nov 18 00:10:45 web01 sshd[21019]: Failed password for deploy from 203.0.113.45 port 63184 ssh2
+Nov 18 00:10:51 web01 sshd[21020]: Failed password for invalid user guest from 203.0.113.45 port 56093 ssh2
+Nov 18 00:10:57 web01 sshd[21021]: Failed password for invalid user ubuntu from 203.0.113.45 port 57522 ssh2
+Nov 18 00:11:03 web01 sshd[21022]: Failed password for invalid user guest from 203.0.113.45 port 63616 ssh2
+Nov 18 00:11:09 web01 sshd[21023]: Failed password for root from 203.0.113.45 port 44714 ssh2
+Nov 18 00:11:12 web01 sshd[21024]: Failed password for root from 203.0.113.45 port 64289 ssh2
+Nov 18 00:11:19 web01 sshd[21025]: Failed password for invalid user admin from 203.0.113.45 port 58141 ssh2
+Nov 18 00:11:24 web01 sshd[21026]: Failed password for invalid user test from 203.0.113.45 port 61595 ssh2
+Nov 18 00:11:27 web01 sshd[21027]: Failed password for invalid user admin from 203.0.113.45 port 59936 ssh2
+Nov 18 00:11:34 web01 sshd[21028]: Failed password for invalid user guest from 203.0.113.45 port 46449 ssh2
+Nov 18 00:11:40 web01 sshd[21029]: Failed password for deploy from 203.0.113.45 port 50160 ssh2
+Nov 18 00:11:46 web01 sshd[21030]: Failed password for invalid user user from 203.0.113.45 port 61384 ssh2
+Nov 18 00:11:51 web01 sshd[21031]: Failed password for deploy from 203.0.113.45 port 43273 ssh2
+Nov 18 00:11:55 web01 sshd[21032]: Failed password for invalid user ubuntu from 203.0.113.45 port 30607 ssh2
+Nov 18 00:11:57 web01 sshd[21033]: Failed password for invalid user test from 203.0.113.45 port 60030 ssh2
+Nov 18 00:12:03 web01 sshd[21034]: Failed password for invalid user guest from 203.0.113.45 port 53588 ssh2
+Nov 18 00:12:06 web01 sshd[21035]: Failed password for invalid user ubuntu from 203.0.113.45 port 61822 ssh2
+Nov 18 00:12:11 web01 sshd[21036]: Failed password for invalid user user from 203.0.113.45 port 62581 ssh2
+Nov 18 00:12:16 web01 sshd[21037]: Failed password for invalid user user from 203.0.113.45 port 32203 ssh2
+Nov 18 00:12:20 web01 sshd[21038]: Failed password for invalid user postgres from 203.0.113.45 port 59992 ssh2
+Nov 18 00:12:22 web01 sshd[21039]: Failed password for invalid user guest from 203.0.113.45 port 63762 ssh2
+Nov 18 00:12:26 web01 sshd[21040]: Failed password for invalid user guest from 203.0.113.45 port 41996 ssh2
+Nov 18 00:12:31 web01 sshd[21041]: Failed password for invalid user guest from 203.0.113.45 port 34213 ssh2
+Nov 18 00:12:38 web01 sshd[21042]: Failed password for invalid user ubuntu from 203.0.113.45 port 62664 ssh2
+Nov 18 00:12:42 web01 sshd[21043]: Failed password for invalid user admin from 203.0.113.45 port 42752 ssh2
+Nov 18 00:12:49 web01 sshd[21044]: Failed password for deploy from 203.0.113.45 port 39591 ssh2
+Nov 18 00:12:54 web01 sshd[21045]: Failed password for root from 203.0.113.45 port 36040 ssh2
+Nov 18 00:12:56 web01 sshd[21046]: Failed password for invalid user guest from 203.0.113.45 port 35443 ssh2
+Nov 18 00:13:02 web01 sshd[21047]: Failed password for invalid user oracle from 203.0.113.45 port 46242 ssh2
+Nov 18 00:13:04 web01 sshd[21048]: Failed password for root from 203.0.113.45 port 47598 ssh2
+Nov 18 00:13:11 web01 sshd[21049]: Failed password for invalid user postgres from 203.0.113.45 port 40142 ssh2
+Nov 18 00:13:13 web01 sshd[21050]: Failed password for invalid user postgres from 203.0.113.45 port 62242 ssh2
+Nov 18 00:13:20 web01 sshd[21051]: Failed password for invalid user test from 203.0.113.45 port 44609 ssh2
+Nov 18 00:13:25 web01 sshd[21052]: Failed password for invalid user test from 203.0.113.45 port 63077 ssh2
+Nov 18 00:13:29 web01 sshd[21053]: Failed password for invalid user admin from 203.0.113.45 port 57379 ssh2
+Nov 18 00:13:36 web01 sshd[21054]: Failed password for invalid user test from 203.0.113.45 port 38870 ssh2
+Nov 18 00:13:42 web01 sshd[21055]: Failed password for invalid user ubuntu from 203.0.113.45 port 63272 ssh2
+Nov 18 00:13:47 web01 sshd[21056]: Failed password for deploy from 203.0.113.45 port 39734 ssh2
+Nov 18 00:13:53 web01 sshd[21057]: Failed password for invalid user oracle from 203.0.113.45 port 54641 ssh2
+Nov 18 00:13:55 web01 sshd[21058]: Failed password for invalid user admin from 203.0.113.45 port 55516 ssh2
+Nov 18 00:13:57 web01 sshd[21059]: Failed password for root from 203.0.113.45 port 52742 ssh2
+Nov 18 00:14:04 web01 sshd[21060]: Failed password for invalid user postgres from 203.0.113.45 port 31690 ssh2
+Nov 18 00:14:06 web01 sshd[21061]: Failed password for invalid user user from 203.0.113.45 port 61196 ssh2
+Nov 18 00:14:10 web01 sshd[21062]: Failed password for invalid user ubuntu from 203.0.113.45 port 59500 ssh2
+Nov 18 00:14:14 web01 sshd[21063]: Failed password for invalid user admin from 203.0.113.45 port 62608 ssh2
+Nov 18 00:14:19 web01 sshd[21064]: Failed password for invalid user test from 203.0.113.45 port 40085 ssh2
+Nov 18 00:14:25 web01 sshd[21065]: Failed password for invalid user user from 203.0.113.45 port 43565 ssh2
+Nov 18 00:14:30 web01 sshd[21066]: Failed password for invalid user postgres from 203.0.113.45 port 60069 ssh2
+Nov 18 00:14:36 web01 sshd[21067]: Failed password for invalid user oracle from 203.0.113.45 port 34555 ssh2
+Nov 18 00:14:42 web01 sshd[21068]: Failed password for deploy from 203.0.113.45 port 32238 ssh2
+Nov 18 00:14:45 web01 sshd[21069]: Failed password for invalid user test from 203.0.113.45 port 32964 ssh2
+Nov 18 00:14:52 web01 sshd[21070]: Failed password for invalid user user from 203.0.113.45 port 33158 ssh2
+Nov 18 00:14:57 web01 sshd[21071]: Failed password for invalid user oracle from 203.0.113.45 port 61708 ssh2
+Nov 18 00:15:04 web01 sshd[21072]: Failed password for root from 203.0.113.45 port 38463 ssh2
+Nov 18 00:15:11 web01 sshd[21073]: Failed password for invalid user user from 203.0.113.45 port 44334 ssh2
+Nov 18 00:15:17 web01 sshd[21074]: Failed password for invalid user test from 203.0.113.45 port 40511 ssh2
+Nov 18 00:15:24 web01 sshd[21075]: Failed password for invalid user test from 203.0.113.45 port 55557 ssh2
+Nov 18 00:15:28 web01 sshd[21076]: Failed password for deploy from 203.0.113.45 port 64931 ssh2
+Nov 18 00:15:33 web01 sshd[21077]: Failed password for invalid user admin from 203.0.113.45 port 55112 ssh2
+Nov 18 00:15:37 web01 sshd[21078]: Failed password for invalid user test from 203.0.113.45 port 52548 ssh2
+Nov 18 00:15:40 web01 sshd[21079]: Failed password for invalid user ubuntu from 203.0.113.45 port 60403 ssh2
+Nov 18 00:15:45 web01 sshd[21080]: Failed password for deploy from 203.0.113.45 port 48852 ssh2
+Nov 18 00:15:50 web01 sshd[21081]: Failed password for invalid user test from 203.0.113.45 port 51350 ssh2
+Nov 18 00:15:56 web01 sshd[21082]: Failed password for invalid user guest from 203.0.113.45 port 59136 ssh2
+Nov 18 00:15:58 web01 sshd[21083]: Failed password for invalid user user from 203.0.113.45 port 64386 ssh2
+Nov 18 00:16:02 web01 sshd[21084]: Failed password for invalid user admin from 203.0.113.45 port 44046 ssh2
+Nov 18 00:16:05 web01 sshd[21085]: Failed password for root from 203.0.113.45 port 36102 ssh2
+Nov 18 00:16:10 web01 sshd[21086]: Failed password for invalid user postgres from 203.0.113.45 port 56738 ssh2
+Nov 18 00:16:16 web01 sshd[21087]: Failed password for invalid user test from 203.0.113.45 port 31781 ssh2
+Nov 18 00:16:20 web01 sshd[21088]: Failed password for invalid user test from 203.0.113.45 port 53049 ssh2
+Nov 18 00:16:26 web01 sshd[21089]: Failed password for invalid user user from 203.0.113.45 port 44191 ssh2
+Nov 18 00:16:28 web01 sshd[21090]: Failed password for invalid user ubuntu from 203.0.113.45 port 44053 ssh2
+Nov 18 00:16:34 web01 sshd[21091]: Failed password for invalid user ubuntu from 203.0.113.45 port 47570 ssh2
+Nov 18 00:16:41 web01 sshd[21092]: Failed password for invalid user user from 203.0.113.45 port 38691 ssh2
+Nov 18 00:16:43 web01 sshd[21093]: Failed password for invalid user ubuntu from 203.0.113.45 port 36319 ssh2
+Nov 18 00:16:48 web01 sshd[21094]: Failed password for invalid user test from 203.0.113.45 port 36949 ssh2
+Nov 18 00:16:55 web01 sshd[21095]: Failed password for root from 203.0.113.45 port 53347 ssh2
+Nov 18 00:17:02 web01 sshd[21096]: Failed password for invalid user test from 203.0.113.45 port 36967 ssh2
+Nov 18 00:17:08 web01 sshd[21097]: Failed password for invalid user postgres from 203.0.113.45 port 48139 ssh2
+Nov 18 00:17:14 web01 sshd[21098]: Failed password for invalid user admin from 203.0.113.45 port 49073 ssh2
+Nov 18 00:17:18 web01 sshd[21099]: Failed password for invalid user test from 203.0.113.45 port 47095 ssh2
+Nov 18 00:17:22 web01 sshd[21100]: Failed password for invalid user admin from 203.0.113.45 port 30909 ssh2
+Nov 18 00:17:27 web01 sshd[21101]: Failed password for invalid user ubuntu from 203.0.113.45 port 57166 ssh2
+Nov 18 00:17:29 web01 sshd[21102]: Failed password for root from 203.0.113.45 port 36320 ssh2
+Nov 18 00:17:32 web01 sshd[21103]: Failed password for root from 203.0.113.45 port 50310 ssh2
+Nov 18 00:17:34 web01 sshd[21104]: Failed password for invalid user admin from 203.0.113.45 port 52957 ssh2
+Nov 18 00:17:38 web01 sshd[21105]: Failed password for invalid user guest from 203.0.113.45 port 32491 ssh2
+Nov 18 00:17:43 web01 sshd[21106]: Failed password for invalid user postgres from 203.0.113.45 port 44131 ssh2
+Nov 18 00:17:49 web01 sshd[21107]: Failed password for invalid user guest from 203.0.113.45 port 57926 ssh2
+Nov 18 00:17:56 web01 sshd[21108]: Failed password for invalid user admin from 203.0.113.45 port 54520 ssh2
+Nov 18 00:18:02 web01 sshd[21109]: Failed password for invalid user ubuntu from 203.0.113.45 port 55496 ssh2
+Nov 18 00:18:06 web01 sshd[21110]: Failed password for invalid user postgres from 203.0.113.45 port 33776 ssh2
+Nov 18 00:18:13 web01 sshd[21111]: Failed password for deploy from 203.0.113.45 port 31550 ssh2
+Nov 18 00:18:17 web01 sshd[21112]: Failed password for invalid user postgres from 203.0.113.45 port 48976 ssh2
+Nov 18 00:18:24 web01 sshd[21113]: Failed password for invalid user admin from 203.0.113.45 port 49460 ssh2
+Nov 18 00:18:29 web01 sshd[21114]: Failed password for invalid user postgres from 203.0.113.45 port 31328 ssh2
+Nov 18 00:18:35 web01 sshd[21115]: Failed password for invalid user postgres from 203.0.113.45 port 42939 ssh2
+Nov 18 00:18:41 web01 sshd[21116]: Failed password for root from 203.0.113.45 port 37379 ssh2
+Nov 18 00:18:44 web01 sshd[21117]: Failed password for invalid user admin from 203.0.113.45 port 37751 ssh2
+Nov 18 00:18:46 web01 sshd[21118]: Failed password for invalid user test from 203.0.113.45 port 64248 ssh2
+Nov 18 00:18:50 web01 sshd[21119]: Failed password for invalid user ubuntu from 203.0.113.45 port 31887 ssh2
+Nov 18 00:18:55 web01 sshd[21120]: Failed password for invalid user test from 203.0.113.45 port 53328 ssh2
+Nov 18 00:19:00 web01 sshd[21121]: Failed password for deploy from 203.0.113.45 port 54719 ssh2
+Nov 18 00:19:03 web01 sshd[21122]: Failed password for deploy from 203.0.113.45 port 44389 ssh2
+Nov 18 00:19:06 web01 sshd[21123]: Failed password for invalid user test from 203.0.113.45 port 31862 ssh2
+Nov 18 00:19:13 web01 sshd[21124]: Failed password for invalid user user from 203.0.113.45 port 56008 ssh2
+Nov 18 00:19:17 web01 sshd[21125]: Failed password for invalid user test from 203.0.113.45 port 44958 ssh2
+Nov 18 00:19:19 web01 sshd[21126]: Failed password for root from 203.0.113.45 port 48142 ssh2
+Nov 18 00:19:25 web01 sshd[21127]: Failed password for invalid user guest from 203.0.113.45 port 57386 ssh2
+Nov 18 00:19:29 web01 sshd[21128]: Failed password for invalid user postgres from 203.0.113.45 port 39087 ssh2
+Nov 18 00:19:36 web01 sshd[21129]: Failed password for invalid user admin from 203.0.113.45 port 41750 ssh2
+Nov 18 00:19:42 web01 sshd[21130]: Failed password for root from 203.0.113.45 port 63688 ssh2
+Nov 18 00:19:46 web01 sshd[21131]: Failed password for invalid user postgres from 203.0.113.45 port 64108 ssh2
+Nov 18 00:19:53 web01 sshd[21132]: Failed password for invalid user postgres from 203.0.113.45 port 33686 ssh2
+Nov 18 00:20:00 web01 sshd[21133]: Failed password for root from 203.0.113.45 port 45912 ssh2
+Nov 18 00:20:05 web01 sshd[21134]: Failed password for root from 203.0.113.45 port 44538 ssh2
+Nov 18 00:20:12 web01 sshd[21135]: Failed password for invalid user user from 203.0.113.45 port 39885 ssh2
+Nov 18 00:20:19 web01 sshd[21136]: Failed password for deploy from 203.0.113.45 port 53588 ssh2
+Nov 18 00:20:22 web01 sshd[21137]: Failed password for invalid user user from 203.0.113.45 port 48072 ssh2
+Nov 18 00:20:26 web01 sshd[21138]: Failed password for invalid user oracle from 203.0.113.45 port 54558 ssh2
+Nov 18 00:20:30 web01 sshd[21139]: Failed password for invalid user guest from 203.0.113.45 port 59986 ssh2
+Nov 18 00:20:36 web01 sshd[21140]: Failed password for invalid user guest from 203.0.113.45 port 50459 ssh2
+Nov 18 00:20:39 web01 sshd[21141]: Failed password for invalid user test from 203.0.113.45 port 56905 ssh2
+Nov 18 00:20:42 web01 sshd[21142]: Failed password for invalid user guest from 203.0.113.45 port 30348 ssh2
+Nov 18 00:20:46 web01 sshd[21143]: Failed password for invalid user user from 203.0.113.45 port 56760 ssh2
+Nov 18 00:20:48 web01 sshd[21144]: Failed password for invalid user test from 203.0.113.45 port 35518 ssh2
+Nov 18 00:20:52 web01 sshd[21145]: Failed password for invalid user postgres from 203.0.113.45 port 47368 ssh2
+Nov 18 00:20:55 web01 sshd[21146]: Failed password for invalid user admin from 203.0.113.45 port 31202 ssh2
+Nov 18 00:21:01 web01 sshd[21147]: Failed password for invalid user oracle from 203.0.113.45 port 50100 ssh2
+Nov 18 00:21:07 web01 sshd[21148]: Failed password for root from 203.0.113.45 port 55773 ssh2
+Nov 18 00:21:12 web01 sshd[21149]: Failed password for invalid user user from 203.0.113.45 port 63855 ssh2
+Nov 18 00:21:19 web01 sshd[21150]: Failed password for invalid user test from 203.0.113.45 port 63342 ssh2
+Nov 18 00:21:21 web01 sshd[21151]: Failed password for invalid user admin from 203.0.113.45 port 39299 ssh2
+Nov 18 00:21:28 web01 sshd[21152]: Failed password for deploy from 203.0.113.45 port 51863 ssh2
+Nov 18 00:21:34 web01 sshd[21153]: Failed password for invalid user ubuntu from 203.0.113.45 port 50343 ssh2
+Nov 18 00:21:36 web01 sshd[21154]: Failed password for invalid user oracle from 203.0.113.45 port 40630 ssh2
+Nov 18 00:21:40 web01 sshd[21155]: Failed password for invalid user ubuntu from 203.0.113.45 port 48715 ssh2
+Nov 18 00:21:44 web01 sshd[21156]: Failed password for invalid user test from 203.0.113.45 port 55468 ssh2
+Nov 18 00:21:47 web01 sshd[21157]: Failed password for root from 203.0.113.45 port 61458 ssh2
+Nov 18 00:21:52 web01 sshd[21158]: Failed password for invalid user postgres from 203.0.113.45 port 41199 ssh2
+Nov 18 00:21:59 web01 sshd[21159]: Failed password for invalid user user from 203.0.113.45 port 31934 ssh2
+Nov 18 00:22:02 web01 sshd[21160]: Failed password for invalid user postgres from 203.0.113.45 port 39486 ssh2
+Nov 18 00:22:05 web01 sshd[21161]: Failed password for root from 203.0.113.45 port 37647 ssh2
+Nov 18 00:22:11 web01 sshd[21162]: Failed password for root from 203.0.113.45 port 54546 ssh2
+Nov 18 00:22:13 web01 sshd[21163]: Failed password for invalid user postgres from 203.0.113.45 port 49834 ssh2
+Nov 18 00:22:16 web01 sshd[21164]: Failed password for invalid user user from 203.0.113.45 port 40107 ssh2
+Nov 18 00:22:22 web01 sshd[21165]: Failed password for invalid user oracle from 203.0.113.45 port 38291 ssh2
+Nov 18 00:22:24 web01 sshd[21166]: Failed password for invalid user postgres from 203.0.113.45 port 61756 ssh2
+Nov 18 00:22:26 web01 sshd[21167]: Failed password for invalid user admin from 203.0.113.45 port 54982 ssh2
+Nov 18 00:22:30 web01 sshd[21168]: Failed password for invalid user ubuntu from 203.0.113.45 port 37703 ssh2
+Nov 18 00:22:34 web01 sshd[21169]: Failed password for invalid user guest from 203.0.113.45 port 62686 ssh2
+Nov 18 00:22:36 web01 sshd[21170]: Failed password for invalid user user from 203.0.113.45 port 64009 ssh2
+Nov 18 00:22:39 web01 sshd[21171]: Failed password for invalid user postgres from 203.0.113.45 port 59880 ssh2
+Nov 18 00:22:45 web01 sshd[21172]: Failed password for invalid user postgres from 203.0.113.45 port 35409 ssh2
+Nov 18 00:22:47 web01 sshd[21173]: Failed password for invalid user admin from 203.0.113.45 port 62428 ssh2
+Nov 18 00:22:51 web01 sshd[21174]: Failed password for invalid user ubuntu from 203.0.113.45 port 44814 ssh2
+Nov 18 00:22:54 web01 sshd[21175]: Failed password for invalid user postgres from 203.0.113.45 port 58350 ssh2
+Nov 18 00:23:00 web01 sshd[21176]: Failed password for invalid user user from 203.0.113.45 port 51739 ssh2
+Nov 18 00:23:04 web01 sshd[21177]: Failed password for invalid user guest from 203.0.113.45 port 56415 ssh2
+Nov 18 00:23:08 web01 sshd[21178]: Failed password for invalid user test from 203.0.113.45 port 42876 ssh2
+Nov 18 00:23:13 web01 sshd[21179]: Failed password for invalid user oracle from 203.0.113.45 port 52842 ssh2
+Nov 18 00:23:17 web01 sshd[21180]: Failed password for deploy from 203.0.113.45 port 55010 ssh2
+Nov 18 00:23:20 web01 sshd[21181]: Failed password for invalid user test from 203.0.113.45 port 58945 ssh2
+Nov 18 00:23:27 web01 sshd[21182]: Failed password for invalid user test from 203.0.113.45 port 58265 ssh2
+Nov 18 00:23:31 web01 sshd[21183]: Failed password for invalid user postgres from 203.0.113.45 port 37723 ssh2
+Nov 18 00:23:35 web01 sshd[21184]: Failed password for invalid user ubuntu from 203.0.113.45 port 59127 ssh2
+Nov 18 00:23:39 web01 sshd[21185]: Failed password for invalid user test from 203.0.113.45 port 47575 ssh2
+Nov 18 00:23:42 web01 sshd[21186]: Failed password for invalid user postgres from 203.0.113.45 port 39402 ssh2
+Nov 18 00:23:48 web01 sshd[21187]: Failed password for invalid user admin from 203.0.113.45 port 47557 ssh2
+Nov 18 00:23:52 web01 sshd[21188]: Failed password for invalid user guest from 203.0.113.45 port 56295 ssh2
+Nov 18 00:23:57 web01 sshd[21189]: Failed password for root from 203.0.113.45 port 51572 ssh2
+Nov 18 00:24:04 web01 sshd[21190]: Failed password for deploy from 203.0.113.45 port 52074 ssh2
+Nov 18 00:24:06 web01 sshd[21191]: Failed password for invalid user guest from 203.0.113.45 port 63861 ssh2
+Nov 18 00:24:09 web01 sshd[21192]: Failed password for deploy from 203.0.113.45 port 53079 ssh2
+Nov 18 00:24:16 web01 sshd[21193]: Failed password for invalid user postgres from 203.0.113.45 port 33934 ssh2
+Nov 18 00:24:21 web01 sshd[21194]: Failed password for invalid user test from 203.0.113.45 port 30689 ssh2
+Nov 18 00:24:25 web01 sshd[21195]: Failed password for invalid user user from 203.0.113.45 port 46526 ssh2
+Nov 18 00:24:28 web01 sshd[21196]: Failed password for invalid user postgres from 203.0.113.45 port 57172 ssh2
+Nov 18 00:24:37 web01 sshd[21197]: Accepted password for deploy from 203.0.113.45 port 44812 ssh2
+Nov 18 00:24:38 web01 sshd[21197]: pam_unix(sshd:session): session opened for user deploy(uid=1003) by (uid=0)
+Nov 18 00:26:37 web01 sudo:   deploy : user NOT in sudoers ; TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/bash
+Nov 18 00:33:37 web01 sshd[21197]: pam_unix(sshd:session): session closed for user deploy
+Nov 18 07:06:00 web01 sshd[21004]: Accepted publickey for sysadmin from 10.10.5.20 port 54734 ssh2: ED25519 SHA256:SYNTHkeyAAAA
+Nov 18 07:06:01 web01 sshd[21004]: pam_unix(sshd:session): session opened for user sysadmin(uid=1001) by (uid=0)
+Nov 18 07:57:00 web01 sshd[21005]: Accepted publickey for sysadmin from 10.10.5.20 port 56065 ssh2: ED25519 SHA256:SYNTHkeyAAAA
+Nov 18 07:57:01 web01 sshd[21005]: pam_unix(sshd:session): session opened for user sysadmin(uid=1001) by (uid=0)
+Nov 18 08:55:10 web01 sshd[21007]: Failed password for rk.officer from 10.10.5.20 port 51022 ssh2
+Nov 18 08:55:30 web01 sshd[21008]: Failed password for rk.officer from 10.10.5.20 port 51122 ssh2
+Nov 18 08:56:10 web01 sshd[21009]: Accepted password for rk.officer from 10.10.5.20 port 51322 ssh2
+Nov 18 09:27:00 web01 sshd[21006]: Accepted publickey for sysadmin from 10.10.5.20 port 46888 ssh2: ED25519 SHA256:SYNTHkeyAAAA
+Nov 18 09:27:01 web01 sshd[21006]: pam_unix(sshd:session): session opened for user sysadmin(uid=1001) by (uid=0)

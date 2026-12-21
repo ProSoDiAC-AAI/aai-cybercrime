@@ -1,0 +1,72 @@
+{
+  "CL-01": {
+    "members": [
+      "SYN-NCRP-2026-0001",
+      "SYN-NCRP-2026-0002",
+      "SYN-NCRP-2026-0003",
+      "SYN-NCRP-2026-0034",
+      "SYN-NCRP-2026-0035",
+      "SYN-NCRP-2026-0038"
+    ],
+    "example_shared_identifiers": [
+      "gb vip profit club",
+      "goldenbull.desk@synthpay"
+    ]
+  },
+  "CL-02": {
+    "members": [
+      "SYN-NCRP-2026-0005",
+      "SYN-NCRP-2026-0006",
+      "SYN-NCRP-2026-0007"
+    ],
+    "example_shared_identifiers": [
+      "quickhire-tasks.example",
+      "taskpay.hr@synthpay"
+    ]
+  },
+  "CL-03": {
+    "members": [
+      "SYN-NCRP-2026-0008",
+      "SYN-NCRP-2026-0009"
+    ],
+    "example_shared_identifiers": [
+      "@meera_love_22"
+    ]
+  },
+  "CL-04": {
+    "members": [
+      "SYN-NCRP-2026-0014",
+      "SYN-NCRP-2026-0015"
+    ],
+    "example_shared_identifiers": [
+      "+91-0333-445566"
+    ]
+  },
+  "CL-05": {
+    "members": [
+      "SYN-NCRP-2026-0016",
+      "SYN-NCRP-2026-0017"
+    ],
+    "example_shared_identifiers": [
+      "instarupee lite"
+    ]
+  },
+  "CL-06": {
+    "members": [
+      "SYN-NCRP-2026-0028",
+      "SYN-NCRP-2026-0029"
+    ],
+    "example_shared_identifiers": [
+      "mega-sale-store.test"
+    ]
+  },
+  "CL-07": {
+    "members": [
+      "SYN-NCRP-2026-0031",
+      "SYN-NCRP-2026-0032"
+    ],
+    "example_shared_identifiers": [
+      "+91-0345-678123"
+    ]
+  }
+}

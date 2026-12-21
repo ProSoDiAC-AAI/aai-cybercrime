@@ -1,0 +1,26 @@
+[SYNTHETIC TRAINING DATA - case CASE-SYN-2026-017 is fictitious. All persons, numbers, accounts, apps and domains are invented. Not evidence.]
+
+CASE BRIEF - CASE-SYN-2026-017 (training exercise)
+Unit: Cyber Police Station, Sample City (fictitious)
+Linked complaint: SYN-NCRP-2026-0001 (duplicate submission SYN-NCRP-2026-0035)
+Offence type (for discussion only): online investment fraud using a fake trading app; impersonation; use of mule bank accounts.
+
+Victim: Ravi Kumar Verma, 42, school teacher, Sample City, mobile +91-00100-07331, account SYNACC-1001-0001 (Demo National Bank).
+Reported: 02 Nov 2026 10:42 IST via 1930 helpline.
+
+Exhibits available to your group (all SYNTHETIC):
+  EXH-01  Victim mobile phone - chat exports (Priya; group 'GB VIP Profit Club') and SMS export
+  EXH-02  Screenshot of UPI payment (IMG-20261015-WA0003.jpg) - represented by its hash only
+  EXH-03  Victim mailbox export (3 emails)
+  EXH-04  Bank statement / transaction ledger (dataset c) and account KYC master
+  EXH-05  CDR of suspect numbers +91-07000-11122 and +91-07000-33344
+  EXH-06  Device inventory and chain-of-custody register
+
+Your tasks (Lab 5):
+  1. Analyse the complaint and identify all suspect identifiers.
+  2. Verify the integrity (SHA-256) of each exhibit file against the device inventory before using it.
+  3. Build a single, source-referenced case timeline (convert all times to IST).
+  4. Trace the money trail from the victim's account and identify mule layers.
+  5. Identify links between the suspects, the mule accounts and other complaints.
+  6. List gaps, inconsistencies and next legal/procedural steps for the Investigating Officer.
+Remember: AI output is an investigative aid, not evidence. Every statement in your report must point to a source exhibit.

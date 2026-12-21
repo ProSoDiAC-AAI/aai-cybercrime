@@ -1,0 +1,32 @@
+LAB 1 basic agent | provider=ollama model=qwen2.5:3b endpoint=http://localhost:11434/v1 | SYNTHETIC data only
+
+OFFICER: Is goldenbull.desk@synthpay mentioned in any complaint?
+  [step 1] ACT  -> search_complaints({"query": "goldenbull.desk@synthpay"})
+  [step 1] OBSERVE <- 3 complaint(s) match 'goldenbull.desk@synthpay'.
+AGENT: There are 3 complaints mentioning "goldenbull.desk@synthpay". They are related to Investment/Trading Scams. The amounts involved range from Rs 120,000 to Rs 485,000. A human officer must review and approve any actions based on this information.
+Verify before acting - AI output is not evidence.
+
+OFFICER: Money was sent at 2026-11-06 07:40 and the victim called us at 2026-11-06 08:15. How urgent is this?
+  [step 1] ACT  -> golden_hour_check({"incident_time": "2026-11-06 07:40", "reported_time": "2026-11-06 08:15"})
+  [step 1] OBSERVE <- Delay = 0.6 hours. WITHIN golden hour window - treat as Priority 1, raise 1930/NCRP alert immediately. (Training rule from SOP-01 section 3.)
+AGENT: The incident is within the golden hour window, so it should be treated as a Priority 1 case. A 1930/NCRP alert should be raised immediately. A human officer must review and approve this action.
+Verify before acting - AI output is not evidence.
+
+OFFICER: What does our SOP say about computing a hash after acquiring evidence?
+  [step 1] ACT  -> lookup_sop({"topic": "computing hash after acquiring evidence"})
+  [step 1] OBSERVE <- [SOP-02_Digital_Evidence_and_Chain_of_Custody] 3. Acquisition and hashing
+AGENT: Our SOP states that after acquiring evidence, a cryptographic hash (SHA-256 preferred) should be computed and recorded on the exhibit form. It also mentions that the hash value must be included in the certificate under the Bharatiya Sakshya Adhiniyam, 2023 (BSA), which requires a certificate with the hash value and the algorithm used, with the hash report enclosed.
+Verify before acting - AI output is not evidence.
+
+OFFICER: Remember: complaint SYN-NCRP-2026-0004 needs a call-back at 5 pm.
+  [step 1] ACT  -> remember({"note": "call-back for complaint SYN-NCRP-2026-0004 at 5 pm"})
+  [step 1] OBSERVE <- Saved to memory (item 1).
+AGENT: The call-back for complaint SYN-NCRP-2026-0004 at 5 pm has been saved to your memory.
+Verify before acting - AI output is not evidence.
+
+OFFICER: What do you remember?
+  [step 1] ACT  -> recall({})
+  [step 1] OBSERVE <- Memory: call-back for complaint SYN-NCRP-2026-0004 at 5 pm
+AGENT: You have remembered a call-back for complaint SYN-NCRP-2026-0004 at 5 pm.
+Verify before acting - AI output is not evidence.
+

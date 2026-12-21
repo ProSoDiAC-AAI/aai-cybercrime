@@ -1,0 +1,19 @@
+LAB 3 RAG assistant | provider=ollama model=qwen2.5:3b endpoint=http://localhost:11434/v1 | retriever=dense-embeddings | chunks=45
+
+  RQ-01 HIT  expected SOP-01 / SOP-03 got ['SOP-01', 'SOP-03']
+  RQ-02 HIT  expected SOP-01         got ['REF-01', 'SOP-01']
+  RQ-03 HIT  expected SOP-01 / REF-01 got ['REF-01', 'SOP-01', 'SOP-02', 'SOP-03']
+  RQ-04 HIT  expected SOP-01 / SOP-03 got ['SOP-01', 'SOP-03']
+  RQ-05 HIT  expected SOP-02         got ['SOP-01', 'SOP-02', 'SOP-05']
+  RQ-06 HIT  expected SOP-02         got ['SOP-01', 'SOP-02', 'SOP-03']
+  RQ-07 HIT  expected SOP-02 / REF-01 got ['REF-01', 'SOP-02', 'SOP-05']
+  RQ-08 HIT  expected SOP-02 / REF-01 got ['REF-01', 'SOP-02']
+  RQ-09 HIT  expected SOP-03         got ['SOP-01', 'SOP-03']
+  RQ-10 HIT  expected SOP-02 / SOP-03 / REF-01 got ['REF-01', 'SOP-02', 'SOP-03']
+  RQ-11 HIT  expected SOP-04 / REF-01 got ['REF-01', 'SOP-04', 'SOP-05']
+  RQ-12 HIT  expected SOP-04         got ['SOP-01', 'SOP-04']
+  RQ-13 HIT  expected SOP-05         got ['SOP-01', 'SOP-02', 'SOP-05']
+  RQ-14 HIT  expected REF-01         got ['REF-01', 'SOP-04', 'SOP-05']
+  RQ-15 TRAP   PASS -> This is not covered by the approved documents. Check the source document before acting.
+
+  Retrieval hit-rate: 14/14   Hallucination trap handled: 1/1

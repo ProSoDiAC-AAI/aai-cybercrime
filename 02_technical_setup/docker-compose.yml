@@ -1,0 +1,87 @@
+# Agentic AI for Cyber Security and Cybercrime Investigation - instructor server stack
+# Based on the official Langflow docker_example/docker-compose.yml (PostgreSQL backend), pinned to Langflow 1.14.0.
+#
+#   cp compose.env.example .env      # then edit the passwords
+#   docker compose up -d                           # Langflow + PostgreSQL
+#   docker compose --profile ollama up -d          # + Ollama in Docker (if not installed natively)
+#   docker compose --profile flowise up -d         # + Flowise 3.1.4 (OPTIONAL - project archived Aug 2026)
+#
+# Langflow UI: http://<server-ip>:7860   Flowise UI: http://<server-ip>:3000   Ollama API: http://<server-ip>:11434
+services:
+  langflow:
+    image: langflowai/langflow:1.14.0
+    ports:
+      - "7860:7860"
+    depends_on:
+      - postgres
+    command:
+      - /bin/sh
+      - -c
+      - |
+        export LANGFLOW_DATABASE_URL="$(python -c 'import os; from urllib.parse import quote; print("postgresql://langflow:" + quote(os.environ["POSTGRES_PASSWORD"], safe="") + "@postgres:5432/langflow")')"
+        exec langflow run
+    environment:
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      - LANGFLOW_AUTO_LOGIN=false
+      - LANGFLOW_SUPERUSER=${LANGFLOW_SUPERUSER:-admin}
+      - LANGFLOW_SUPERUSER_PASSWORD=${LANGFLOW_SUPERUSER_PASSWORD:?set LANGFLOW_SUPERUSER_PASSWORD in .env}
+      - LANGFLOW_SECRET_KEY=${LANGFLOW_SECRET_KEY:?set LANGFLOW_SECRET_KEY in .env}
+      - LANGFLOW_CONFIG_DIR=/app/langflow
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-http://host.docker.internal:11434}   # fallback used by Ollama models/embeddings
+    volumes:
+      - langflow-data:/app/langflow
+      - ../05_workflows:/app/workflows:ro
+      - ../04_datasets/e_sop_corpus:/app/sop_corpus:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # lets Langflow reach an Ollama installed on the host (Linux)
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-trixie
+    environment:
+      POSTGRES_USER: langflow
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: langflow
+    volumes:
+      - langflow-postgres:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  ollama:
+    profiles: ["ollama"]
+    image: ollama/ollama:0.40.22
+    ports:
+      - "11434:11434"
+    environment:
+      - OLLAMA_HOST=0.0.0.0:11434
+      - OLLAMA_CONTEXT_LENGTH=8192
+      - OLLAMA_NUM_PARALLEL=2
+      - OLLAMA_KEEP_ALIVE=2h
+    volumes:
+      - ollama:/root/.ollama
+      - ./models:/models:ro        # GGUF files for offline side-loading (scripts/download_models_gguf.sh)
+    # For an NVIDIA GPU (after installing the NVIDIA Container Toolkit) uncomment:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+    restart: unless-stopped
+
+  flowise:
+    profiles: ["flowise"]
+    image: flowiseai/flowise:3.1.4   # final release; repository archived 13 Aug 2026, no further security fixes
+    ports:
+      - "3000:3000"
+    volumes:
+      - flowise-data:/root/.flowise
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+
+volumes:
+  langflow-postgres:
+  langflow-data:
+  ollama:
+  flowise-data:

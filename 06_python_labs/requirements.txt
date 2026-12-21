@@ -1,0 +1,7 @@
+# Lab Python dependencies (tested Dec 2026 with Python 3.12/3.13 on Linux)
+# Labs 1, 3, 4, 5, 6 use only the Python standard library (+ optional splitter below).
+langgraph>=1.0,<2          # Lab 7 multi-agent graph with human-in-the-loop interrupt (tested 1.3.3)
+langchain-core>=1.0,<2     # pulled in by langgraph
+langchain-text-splitters>=1.0,<2   # Lab 3 chunking (optional - has a fallback)
+jupyter                    # optional: to open the notebooks
+pytest                     # to run tests/

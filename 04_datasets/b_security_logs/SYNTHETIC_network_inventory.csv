@@ -1,0 +1,9 @@
+# SYNTHETIC TRAINING DATA - fictitious organisation 'Sample State Police Data Centre (SSPDC)'. Not real logs. Not evidence.
+hostname,ip,zone,role,owner,synthetic_flag
+web01,10.10.1.20,DMZ,Citizen complaint-status portal (Apache/PHP/MySQL),IT-Apps,SYNTHETIC
+FS-01,10.10.30.10,Server LAN,File server - case files share D:\Shares\CaseFiles,IT-Infra,SYNTHETIC
+DC-01,10.10.30.5,Server LAN,Domain controller sspdc.example,IT-Infra,SYNTHETIC
+BKP-01,10.10.30.20,Server LAN,Backup server,IT-Infra,SYNTHETIC
+WS-HR-07,10.10.20.57,User LAN,HR clerk workstation (user hr.clerk1),HR,SYNTHETIC
+SCAN-01,10.10.5.5,IT-Sec,Authorised vulnerability scanner,IT-Sec,SYNTHETIC
+ADMIN-WS,10.10.5.20,IT-Sec,Sysadmin jump workstation,IT-Infra,SYNTHETIC

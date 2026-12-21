@@ -1,0 +1,13 @@
+complaint_id,ai_category,ai_sub_category,ai_priority,ai_reason,missing_information,delay_hours,cluster,duplicate_of,injection_flags,officer_decision,officer_name
+SYN-NCRP-2026-0001,Online Financial Fraud,Investment / Trading Scam,P2,"Loss above Rs 25,000, ongoing threats/harassment/safety risk",None,0.8,CL-01,,,,
+SYN-NCRP-2026-0002,Online Financial Fraud,Investment / Trading Scam,P2,"Loss above Rs 25,000 and account frozen",None,151.3,CL-01,,,,
+SYN-NCRP-2026-0003,Online Financial Fraud,Investment / Trading Scam,P2,"Loss above Rs 25,000 and ongoing threats",None,28.6,CL-01,,,,
+SYN-NCRP-2026-0004,Online Financial Fraud,UPI Fraud - Collect Request,P2,"Loss above Rs 25,000 and delay of 35 minutes",None,0.6,,,,,
+SYN-NCRP-2026-0005,Online Financial Fraud,Fake Job / Task Scam,P2,"Loss above Rs 25,000 and ongoing threats (SMS offering work and demanding more payments)",None,18.2,CL-02,,,,
+SYN-NCRP-2026-0006,Online Financial Fraud,Fake Job / Task Scam,P2,"Loss above Rs 25,000 and ongoing threats (HR person stopped responding).",None,97.8,CL-02,,,,
+SYN-NCRP-2026-0007,Online Financial Fraud,Fake Job / Task Scam,P2,"Loss above Rs 25,000",None,3.3,CL-02,,,,
+SYN-NCRP-2026-0008,Women/Child Related Crime,Sextortion,P2,"Ongoing threats, child victim, large loss",None,10.2,CL-03,,,,
+SYN-NCRP-2026-0009,Online and Social Media Related Crime,Sextortion,P2,"Ongoing threats and harassment, loss above Rs 25,000",None,1.7,CL-03,,,,
+SYN-NCRP-2026-0010,Online Financial Fraud,Phishing SMS - KYC Update,P1,"Delay of 20.3 hours, amount above Rs 25,000, urgent action needed to prevent further loss",None,20.3,,,,,
+SYN-NCRP-2026-0011,Online Financial Fraud,Phishing SMS - Electricity Bill,P2,"Loss above Rs 25,000, ongoing threats/harassment/safety risk",None,1.6,,,,,
+SYN-NCRP-2026-0012,Online Financial Fraud,SIM Swap Fraud,P2,"Loss above Rs 25,000 and SIM swap fraud is ongoing threat.",None,5.9,,,,,

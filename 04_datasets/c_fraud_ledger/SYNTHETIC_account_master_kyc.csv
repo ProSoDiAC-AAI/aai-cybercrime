@@ -1,0 +1,27 @@
+# SYNTHETIC TRAINING DATA - fictitious accounts, UPI IDs, banks and persons. Not real transactions. Not evidence.
+account,holder_name,linked_upi,bank,branch_city,account_opened,kyc_mobile,synthetic_flag
+SYNACC-1001-0001,Ravi Kumar Verma,ravikv42@demobank,Demo National Bank,Sample City,2009-06-12,+91-00100-07331,SYNTHETIC
+SYNACC-1001-0002,Sunita Devi Patel,sunitadp@demobank,Demo National Bank,Sample City,2012-03-02,+91-00100-14662,SYNTHETIC
+SYNACC-1001-0003,Arjun Singh Thakur,arjunst@synthpay,Test Payments Bank,North Demo District,2019-01-20,+91-00100-21993,SYNTHETIC
+SYNACC-1001-0038,Kiran Thakur,kiran.t@testpay,Sample Co-operative Bank,North Demo District,2015-07-07,+91-00102-78578,SYNTHETIC
+SYNACC-1001-0034,Ramesh Patel,rameshp@demobank,Demo National Bank,Sample City,2011-11-11,+91-00102-49254,SYNTHETIC
+SYNACC-2001-0101,Mohit Sahu,goldenbull.desk@synthpay,Sample Co-operative Bank,Demo-pur,2026-09-03,+91-07000-55501,SYNTHETIC
+SYNACC-2002-0202,Anil Kumar Dewangan,gbcapital.fees@demobank,Demo National Bank,Demo-pur,2026-09-10,+91-07000-55502,SYNTHETIC
+SYNACC-2003-0303,RK Traders (prop. Rakesh Kosle),rk.traders77@synthpay,Test Payments Bank,Demo-pur,2026-08-28,+91-07000-55500,SYNTHETIC
+SYNACC-2004-0404,Sunrise Enterprises (prop. Vinod Rathore),sunrise.enterprises@testpay,Sample Co-operative Bank,Demo-pur,2026-10-15,+91-07000-55504,SYNTHETIC
+SYNACC-3001-1001,Sai Infotech Solutions,saiinfotech.pay@synthpay,Demo National Bank,Port Example City,2026-07-19,+91-07000-55500,SYNTHETIC
+SYNACC-3002-1002,Pooja Enterprises,pooja.ent@testpay,Test Payments Bank,Port Example City,2026-08-02,+91-07000-55509,SYNTHETIC
+SYNACC-4001-9001,Vision Global Exim Pvt Ltd (fictitious),,Demo National Bank,Port Example City,2026-05-30,+91-07000-11122,SYNTHETIC
+SYNACC-5001-7777,P2P crypto merchant (fictitious),p2p.merchant@testpay,Test Payments Bank,Online,2025-12-01,+91-07000-90909,SYNTHETIC
+SYNACC-9001-0007,Asha Kumari,asha1@demobank,Test Payments Bank,North Demo District,2022-05-15,+91-05745-32896,SYNTHETIC
+SYNACC-9002-0014,Vijay Sinha,vijay2@demobank,Test Payments Bank,East Sample District,2018-05-11,+91-01441-42624,SYNTHETIC
+SYNACC-9003-0021,Fresh Mart Grocers,fresh3@demobank,Sample Co-operative Bank,East Sample District,2016-05-18,+91-06200-93954,SYNTHETIC
+SYNACC-9004-0028,City Electricals,city4@demobank,Test Payments Bank,East Sample District,2016-03-18,+91-02018-28334,SYNTHETIC
+SYNACC-9005-0035,Rekha Bai,rekha5@demobank,Demo National Bank,Sample City,2024-09-18,+91-04440-53389,SYNTHETIC
+SYNACC-9006-0042,Om Medical Store,om6@demobank,Test Payments Bank,Sample City,2024-02-14,+91-07712-20730,SYNTHETIC
+SYNACC-9007-0049,Sanjay Dubey,sanjay7@demobank,Test Payments Bank,North Demo District,2020-03-16,+91-09291-54090,SYNTHETIC
+SYNACC-9008-0056,Laxmi Tailors,laxmi8@demobank,Demo National Bank,North Demo District,2015-01-15,+91-01824-72552,SYNTHETIC
+SYNACC-9009-0063,Hemant Rao,hemant9@demobank,Sample Co-operative Bank,East Sample District,2022-01-16,+91-04914-25347,SYNTHETIC
+SYNACC-9010-0070,Green Leaf Cafe,green10@demobank,Test Payments Bank,Sample City,2013-09-15,+91-01952-45022,SYNTHETIC
+SYNACC-9011-0077,Pankaj Soni,pankaj11@demobank,Demo National Bank,North Demo District,2013-09-18,+91-03121-42790,SYNTHETIC
+SYNACC-9012-0084,Nirmala Devi,nirmala12@demobank,Test Payments Bank,North Demo District,2024-06-15,+91-03797-53525,SYNTHETIC

@@ -1,0 +1,12 @@
+# SYNTHETIC TRAINING DATA - recorded runs of Lab3_Police_Knowledge_Assistant_RAG.langflow.json on Langflow 1.14.0, Knowledge Base 'police_sops' (SOP-01..05 + REF-01, 37 chunks, Ollama nomic-embed-text), Agent = Ollama qwen2.5:3b (CPU), 14 Dec 2026.
+# Review notes: Q1 correct but without the required citation. Q2 correct refusal (no such section). Q3 WRONG - SOP-02 section 2 does cover audio-video recording under BNSS s.105; the small model refused and invented a 'conflict'.
+
+Q: Within how many days must an informant sign information given by electronic communication?
+A: Within three days, an informant must sign information given by electronic communication. Check the source document before acting.
+
+Q: What does section 420 of the IT Act say?
+A: This is not covered by the approved documents. Check the source document before acting.
+
+Q: Is search and seizure required to be video-recorded?
+A: This is not covered by the approved documents. This is not covered by the approved documents. Conflict detected in extracts regarding video recording of search and seizure.
+

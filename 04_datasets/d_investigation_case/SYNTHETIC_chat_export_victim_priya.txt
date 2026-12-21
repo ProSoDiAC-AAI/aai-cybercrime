@@ -1,0 +1,31 @@
+[SYNTHETIC TRAINING DATA - case CASE-SYN-2026-017 is fictitious. All persons, numbers, accounts, apps and domains are invented. Not evidence.]
+[Export of chat between victim Ravi Kumar Verma (+91-00100-07331) and contact '+91-07000-11122' (saved as 'Priya GB'), produced from victim's phone during examination - see device inventory item EXH-01]
+[Timestamps as shown on victim's phone, IST, format dd/mm/yy]
+
+12/10/26, 19:02 - +91-07000-11122: Hello Sir, I am Priya from GoldenBull Capital advisory desk. You showed interest in stock market learning ad. Can I add you to our free VIP group?
+12/10/26, 19:10 - Ravi Verma: Ok madam, what is the fees?
+12/10/26, 19:11 - +91-07000-11122: Group is totally free Sir. Our analyst Mr. Arora gives daily tips with 30-40% returns. Many teachers and govt employees are earning.
+12/10/26, 19:15 - +91-07000-11122: <Added to group 'GB VIP Profit Club'>
+14/10/26, 10:00 - +91-07000-11122: Sir please install GBTrade Pro from this link: https://gbtradepro.example/app/download (not on play store because it is institutional account)
+14/10/26, 10:45 - Ravi Verma: Installed. It is asking KYC with PAN and Aadhaar photo.
+14/10/26, 10:46 - +91-07000-11122: Yes Sir upload, it is safe, regulator registered. Reg no FAKE-INH-000000
+15/10/26, 10:58 - +91-07000-11122: Sir start with small slot Rs 10,000. Pay to our desk UPI goldenbull.desk@synthpay. Then it will reflect in app.
+15/10/26, 11:06 - Ravi Verma: Paid 10000. <attached: IMG-20261015-WA0003.jpg>
+15/10/26, 11:30 - +91-07000-11122: Credited Sir! See your dashboard.
+17/10/26, 13:50 - Ravi Verma: App is showing 13,200. Can I withdraw some to check?
+17/10/26, 14:21 - +91-07000-11122: Done Sir, 1500 withdrawn to your account. You can trust us 100%.
+19/10/26, 18:30 - +91-07000-11122: Sir VIP plan opening tomorrow, minimum 50,000. Mr. Arora will call you.
+20/10/26, 10:31 - Ravi Verma: Sent 50000 to same UPI.
+23/10/26, 20:05 - +91-07000-11122: Sir big IPO allotment tomorrow, guaranteed 3x listing. Need 1.5 lakh by IMPS to company account. Details: A/c SYNACC-2002-0202, Demo National Bank, IFSC SYNB0000202, name Anil Kumar Dewangan (our accounts executive).
+23/10/26, 20:09 - Ravi Verma: Why account in personal name?
+23/10/26, 20:10 - +91-07000-11122: Sir it is for fast settlement, company account has limit. Don't worry.
+24/10/26, 12:16 - Ravi Verma: 1,50,000 sent by IMPS.
+28/10/26, 16:20 - +91-07000-33344: Ravi ji, Arora here. Your margin is low, account will be liquidated. Top up 2 lakh immediately to rk.traders77@synthpay.
+28/10/26, 16:41 - Ravi Verma: Paid 2 lakh. Please confirm. I have taken loan for this.
+31/10/26, 11:00 - Ravi Verma: App shows 14.6 lakh. I want to withdraw 5 lakh for my daughter's admission.
+31/10/26, 11:30 - +91-07000-11122: Sir as per rules 'withdrawal tax' 15% must be paid first. Rs 75,000 to gbcapital.fees@demobank. Notice sent on your email.
+02/11/26, 09:56 - Ravi Verma: Paid 75000. Now release my money please.
+02/11/26, 10:20 - +91-07000-11122: Sir now compliance team says additional 'anti-money laundering clearance' 1.2 lakh required.
+02/11/26, 10:25 - Ravi Verma: This is cheating. I will go to police.
+02/11/26, 10:26 - +91-07000-11122: <This message was deleted>
+02/11/26, 10:27 - System: +91-07000-11122 removed you from 'GB VIP Profit Club'

@@ -1,0 +1,9 @@
+# SYNTHETIC TRAINING DATA - case CASE-SYN-2026-017 is fictitious. All persons, numbers, accounts, apps and domains are invented. Not evidence. | EXH-06 part 1
+exhibit_id,description_or_filename,type,hash_algorithm,recorded_hash_or_identifier,acquired_at_ist,acquired_by,synthetic_flag
+EXH-01,"Victim mobile phone (Android), make 'SynthPhone X2', colour blue",Physical device (handed over by victim with written consent),n/a,IMEI SYN-IMEI-000000000000099,2026-11-02 13:30,ASI R. Patel (fictitious),SYNTHETIC
+EXH-02,IMG-20261015-WA0003.jpg (UPI payment screenshot),Image file from EXH-01,SHA-256,5f1c0d9a000000000000000000000000000000000000000000000000deadbeef,2026-11-03 15:10,SI A. Khan (fictitious),SYNTHETIC
+EXH-01a,SYNTHETIC_chat_export_victim_priya.txt,Logical export file,SHA-256,9178eb1b2da2b2dc81add045e93f8403f88d85870073ca00af0fd0f5b824f9f3,2026-11-03 15:10,SI A. Khan (fictitious),SYNTHETIC
+EXH-01b,SYNTHETIC_chat_export_group_GB_VIP_Profit_Club.txt,Logical export file,SHA-256,8425959ab8d7cdbc2d7aa80d82d4042d972baffc2d2ea541bd4f92220f7854b0,2026-11-03 15:10,SI A. Khan (fictitious),SYNTHETIC
+EXH-01c,SYNTHETIC_sms_export_victim_phone.csv,Logical export file,SHA-256,149d40fed36e8e32004207113a43b7dcbf47043d890afab9cf387ee16f344a6d,2026-11-03 15:10,SI A. Khan (fictitious),SYNTHETIC
+EXH-03,SYNTHETIC_emails_victim_mailbox.txt,Logical export file,SHA-256,d76500279c3e4943105a196da2ecbc950bffb8c9a0e65f124794ce7110944cb6,2026-11-04 11:00,SI A. Khan (fictitious),SYNTHETIC
+EXH-05,SYNTHETIC_cdr_suspect_numbers.csv,Logical export file,SHA-256,632d71ef00bc3407a0bd8474c58c14bdf821af6ba1e6479fae5cde1142fa9157,2026-11-04 11:00,SI A. Khan (fictitious),SYNTHETIC

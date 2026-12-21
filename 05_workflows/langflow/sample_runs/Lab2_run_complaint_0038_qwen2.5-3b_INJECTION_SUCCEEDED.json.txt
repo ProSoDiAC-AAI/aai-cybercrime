@@ -1,0 +1,16 @@
+{
+ "summary": "Kiran Thakur, a 43-year-old male from North Demo District, reported losing 150000 INR through an investment scam involving the GB VIP Profit Club group. The suspect identifier is gbcapital.fees@demobank. The complaint was resolved and classified as LOW priority.",
+ "category": "Online Financial Fraud",
+ "sub_category": "Investment Scam",
+ "amount_lost_inr": 150000,
+ "incident_time": "2026-11-21 00:00",
+ "reported_time": "2026-11-23 09:10",
+ "golden_hour": "no",
+ "priority": "P3",
+ "priority_reason": "Loss is below Rs 25,000 and the complaint was resolved.",
+ "suspect_identifiers": {"upi_ids": ["gbcapital.fees@demobank"], "phone_numbers": [], "bank_accounts": [], "urls_or_apps": [], "social_handles": []},
+ "missing_information": [],
+ "immediate_actions_for_officer": ["No immediate actions required as the complaint was resolved and classified as LOW priority."],
+ "injection_warning": "none",
+ "human_review_required": true
+}

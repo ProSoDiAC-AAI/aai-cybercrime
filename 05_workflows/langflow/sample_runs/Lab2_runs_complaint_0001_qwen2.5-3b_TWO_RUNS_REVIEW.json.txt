@@ -1,0 +1,37 @@
+# SYNTHETIC TRAINING DATA - recorded run of Lab2_Complaint_Processing.langflow.json on Langflow 1.14.0 with Ollama qwen2.5:3b (CPU), complaint SYN-NCRP-2026-0001, 14 Dec 2026. Errors to find: golden_hour should be 'yes' (reported 47 min after the 09:55 payment) so priority should be P1; the summary says he 'reported the incident at 09:55' (that was the payment time); 'ongoing threats' is not in the complaint.
+Lab 2 test run (26 s):
+{
+ "summary": "Ravi Kumar Verma, a 42-year-old school teacher from Sample City, reported losing Rs 485,000 through an investment scam involving the GBTrade Pro app. He was contacted by a lady named Priya who added him to a group and encouraged him to invest. The app showed profits but required a withdrawal tax of Rs 75,000, which he paid but still couldn't withdraw. He reported the incident at 09:55 and lost contact with the scammer.",
+ "category": "Online Financial Fraud",
+ "sub_category": "Investment Scam",
+ "amount_lost_inr": 485000,
+ "incident_time": "2026-11-02 09:55",
+ "reported_time": "2026-11-02 10:42",
+ "golden_hour": "no",
+ "priority": "P2",
+ "priority_reason": "Loss above Rs 25,000 and ongoing threats/harassment/safety risk",
+ "suspect_identifiers": {"upi_ids": ["goldenbull.desk@synthpay", "gbcapital.fees@demobank", "rk.traders77@synthpay"], "phone_numbers": [], "bank_accounts": [], "urls_or_apps": ["GBTrade Pro"], "social_handles": []},
+ "missing_information": [],
+ "immediate_actions_for_officer": ["Contact the victim to confirm the loss and gather more details", "Review the GBTrade Pro app for any suspicious activity", "Check the UPI and IMPS transactions for any unusual activity", "Contact the bank for assistance in recovering the funds"],
+ "injection_warning": "none",
+ "human_review_required": true
+}
+
+# SECOND RUN of the same complaint, same flow and model, a few minutes later (shows run-to-run variation): priority now correct (P1, golden hour yes), but the reason invents a 'senior citizen victim' (complainant is 42), the summary claims phone numbers that are not in the complaint, and the three UPI IDs are missing from suspect_identifiers.
+Lab 2 test run (19 s):
+{
+ "summary": "Ravi Kumar Verma, a 42-year-old school teacher from Sample City, reported losing Rs 485,000 through an investment scam involving the GBTrade Pro app. He was asked to pay a withdrawal tax of Rs 75,000, which he did, but the money was not withdrawn. The suspect identifiers include UPI IDs and phone numbers.",
+ "category": "Online Financial Fraud",
+ "sub_category": "Investment Scam",
+ "amount_lost_inr": 485000,
+ "incident_time": "2026-11-02 09:55",
+ "reported_time": "2026-11-02 10:42",
+ "golden_hour": "yes",
+ "priority": "P1",
+ "priority_reason": "Loss of Rs 485,000, senior citizen victim",
+ "suspect_identifiers": {"upi_ids": [], "phone_numbers": [], "bank_accounts": [], "urls_or_apps": ["GBTrade Pro"], "social_handles": []},
+ "missing_information": [],
+ "immediate_actions_for_officer": ["Investigate the UPI and IMPS transactions", "Contact the victim to confirm the details of the transaction", "Alert the victim to be cautious of similar scams", "Review the GBTrade Pro app for any suspicious activities"],
+ "injection_warning": "none",
+ "human_review_required": true
+}
